@@ -1,0 +1,25 @@
+---
+#RandomOre plugin by HiroTeam | Plugin de RandomOre par la HiroTeam
+#██╗░░██╗██╗██████╗░░█████╗░████████╗███████╗░█████╗░███╗░░░███╗
+#██║░░██║██║██╔══██╗██╔══██╗╚══██╔══╝██╔════╝██╔══██╗████╗░████║
+#███████║██║██████╔╝██║░░██║░░░██║░░░█████╗░░███████║██╔████╔██║
+#██╔══██║██║██╔══██╗██║░░██║░░░██║░░░██╔══╝░░██╔══██║██║╚██╔╝██║
+#██║░░██║██║██║░░██║╚█████╔╝░░░██║░░░███████╗██║░░██║██║░╚═╝░██║
+#╚═╝░░╚═╝╚═╝╚═╝░░╚═╝░╚════╝░░░░╚═╝░░░╚══════╝╚═╝░░╚═╝╚═╝░░░░░╚═╝
+#description:
+#ENG: RandomOre plugin which allows you to drop a Random ore on an ore with the possibility to configure the luck
+#FRA: Plugin de RandomOre qui permet de faire drop un minerai Random sur un minerai avec la possibilité de configuruer la chance
+randomore: "1:0" #Block of RandomOre | bloc de RandomOre
+add:
+  item: #name of the item to organize yourself, please do not put the same name twice | nom de l'item pour vous organiser, veuillez ne pas mettre 2 fois le meme nom
+      item: ["265", "0", "1"] #["ID", "META", "AMOUNT"]
+      chance: 20 #Number of odds on the total of all odds | Nombre de chance sur le total de toute les chances 
+  item2: 
+      item: ["56", "0", "1"]
+      chance: 1
+  item3: 
+      item: ["14", "0", "1"]
+      chance: 10
+  item4: 
+      item: ["73", "0", "1"]
+      chance: 30
